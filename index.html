@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 关键：禁止缩放，适配移动端视口 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>雪中回响：1972</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 竖屏时的提示遮罩 -->
+    <div id="orientation-lock">
+        <div class="rotate-icon">📱</div>
+        <p>请旋转手机<br>横屏游玩以获得最佳体验</p>
+    </div>
+
+    <!-- 启动页 -->
+    <div id="start-screen">
+        <h1 class="title">雪中回响</h1>
+        <p class="subtitle">1972 - 致敬锈湖</p>
+        <button id="start-btn">进入记忆</button>
+    </div>
+
+    <!-- 游戏主容器 -->
+    <div id="game-wrapper">
+        <div id="game-container">
+            <canvas id="gameCanvas" width="960" height="540"></canvas>
+            
+            <div id="subtitle-layer">
+                <div id="dialogue-text"></div>
+            </div>
+
+            <div id="flash-layer"></div>
+
+            <div id="keypad-modal" class="hidden">
+                <div id="keypad-box">
+                    <div id="keypad-display">----</div>
+                    <div id="keypad-buttons"></div>
+                    <button id="keypad-close">关闭</button>
+                </div>
+            </div>
+
+            <div id="inspect-modal" class="hidden" onclick="this.classList.add('hidden')">
+                <div id="inspect-content">
+                    <img id="inspect-img" src="">
+                    <p id="inspect-desc"></p>
+                </div>
+            </div>
+
+            <div id="inventory-bar"></div>
+            <img id="drag-icon" src="" style="display: none;">
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
